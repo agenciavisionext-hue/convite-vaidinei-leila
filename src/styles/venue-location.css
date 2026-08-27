@@ -1,0 +1,166 @@
+/* Venue Location Styles */
+.venue-section {
+  background-color: var(--color-bg-main);
+}
+
+.venue-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+@media (min-width: 960px) {
+  .venue-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: stretch;
+  }
+}
+
+.venue-info-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.venue-image-wrapper {
+  position: relative;
+  height: 240px;
+  width: 100%;
+  overflow: hidden;
+}
+
+@media (min-width: 600px) {
+  .venue-image-wrapper {
+    height: 280px;
+  }
+}
+
+.venue-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.venue-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: rgba(45, 58, 47, 0.85);
+  backdrop-filter: blur(8px);
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+}
+
+.venue-card-body {
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+@media (min-width: 600px) {
+  .venue-card-body {
+    padding: 32px 28px;
+  }
+}
+
+.venue-name {
+  font-size: 1.8rem;
+  color: var(--color-olive-dark);
+  margin-bottom: 12px;
+}
+
+.venue-address-block {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.venue-pin-icon {
+  color: var(--color-gold);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.venue-address-text {
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: 1.05rem;
+  color: var(--color-text-primary);
+  line-height: 1.5;
+}
+
+.venue-meta-items {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.venue-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+}
+
+.meta-icon {
+  color: var(--color-olive);
+}
+
+.venue-action {
+  margin-top: auto;
+}
+
+.venue-route-btn {
+  width: 100%;
+  font-weight: 600;
+}
+
+/* Container do Mapa */
+.venue-map-container {
+  position: relative;
+  min-height: 380px;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+}
+
+@media (max-width: 959px) {
+  .venue-map-container {
+    height: 380px;
+  }
+}
+
+.venue-iframe-map {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.map-tap-hint {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background-color: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(4px);
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  pointer-events: none;
+}

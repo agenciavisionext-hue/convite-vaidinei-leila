@@ -1,0 +1,14 @@
+{
+  "event": "Casamento Vaidinei & Leila",
+  "basePath": "/assets/casamento-vaidinei-leila/",
+  "assets": [
+    {"file":"01-hero-capa-salao-elegante.jpg","role":"hero","section":"capa"},
+    {"file":"02-detalhe-mesa-floral.jpg","role":"editorial-detail","section":"mensagem-dos-noivos"},
+    {"file":"03-galeria-piscina-deck.jpg","role":"gallery-feature","section":"galeria"},
+    {"file":"04-galeria-lounge-externo.jpg","role":"gallery","section":"galeria"},
+    {"file":"05-galeria-espaco-gourmet.jpg","role":"gallery-and-video-poster","section":"galeria-video"},
+    {"file":"06-local-fachada-cellebration.jpg","role":"venue","section":"local-mapa"},
+    {"file":"07-galeria-salao-mesas.jpg","role":"gallery-portrait","section":"galeria"},
+    {"file":"08-video-tour-local.mp4","role":"venue-tour","section":"conheca-o-local"}
+  ]
+}

@@ -1,0 +1,324 @@
+/* RSVP Form Styles */
+.rsvp-section {
+  background-color: var(--color-bg-secondary);
+}
+
+.rsvp-deadline-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #FFFFFF;
+  border: 1px solid var(--color-border);
+  padding: 8px 18px;
+  border-radius: var(--radius-full);
+  font-size: 0.9rem;
+  color: var(--color-olive-dark);
+  margin-top: 14px;
+  box-shadow: var(--shadow-sm);
+}
+
+.rsvp-deadline-badge strong {
+  color: var(--color-gold-hover);
+}
+
+.rsvp-card {
+  padding: 32px 20px;
+  background-color: #FFFFFF;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+}
+
+@media (min-width: 640px) {
+  .rsvp-card {
+    padding: 48px 40px;
+  }
+}
+
+/* Demo Alert */
+.demo-mode-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background-color: var(--color-gold-light);
+  border: 1px solid var(--color-gold);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  margin-bottom: 24px;
+}
+
+.demo-alert-icon {
+  color: var(--color-gold-hover);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.demo-alert-text {
+  font-size: 0.85rem;
+  color: #4A3B22;
+  line-height: 1.4;
+}
+
+/* Presence Options Grid */
+.presence-options-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+@media (min-width: 500px) {
+  .presence-options-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.presence-option-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 14px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--color-border);
+  background-color: #FAFAFA;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: var(--transition);
+  outline: none;
+}
+
+.presence-option-btn:hover {
+  background-color: #FFFFFF;
+  border-color: var(--color-gold);
+  color: var(--color-text-primary);
+}
+
+.presence-option-btn.selected.active-yes {
+  background-color: var(--color-olive-tint);
+  border-color: var(--color-olive);
+  color: var(--color-olive-dark);
+  font-weight: 600;
+  box-shadow: 0 0 0 1px var(--color-olive);
+}
+
+.presence-option-btn.selected.active-no {
+  background-color: #F8F4F0;
+  border-color: var(--color-gold-hover);
+  color: var(--color-text-primary);
+  font-weight: 600;
+  box-shadow: 0 0 0 1px var(--color-gold-hover);
+}
+
+.option-icon {
+  font-size: 1.1rem;
+}
+
+/* Stepper de Quantidade */
+.quantity-stepper {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.stepper-btn {
+  flex: 1;
+  min-width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background-color: #FAFAFA;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.stepper-btn:hover {
+  background-color: #FFFFFF;
+  border-color: var(--color-gold);
+}
+
+.stepper-btn.active {
+  background-color: var(--color-olive);
+  border-color: var(--color-olive);
+  color: #FFFFFF;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(45, 58, 47, 0.2);
+}
+
+/* Acompanhantes */
+.companions-group {
+  margin-top: 20px;
+  padding: 16px;
+  background-color: var(--color-bg-main);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border-light);
+}
+
+.companions-inputs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.companion-input-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.companion-idx {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-olive);
+  width: 24px;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.label-optional {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  font-weight: normal;
+}
+
+/* Consentimento Checkbox */
+.consent-group {
+  margin-top: 24px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.form-checkbox {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-olive);
+  margin-top: 3px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.checkbox-text {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  line-height: 1.45;
+}
+
+/* Submit Container */
+.rsvp-submit-container {
+  margin-top: 32px;
+}
+
+.rsvp-submit-btn {
+  width: 100%;
+  padding: 16px;
+  font-size: 1.05rem;
+}
+
+.spinner-icon {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.form-submit-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  background-color: var(--color-error-bg);
+  border: 1px solid var(--color-error);
+  border-radius: var(--radius-sm);
+  color: var(--color-error);
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+/* Success Screen */
+.rsvp-success-wrapper {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.success-icon-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background-color: var(--color-olive-tint);
+  color: var(--color-olive);
+  margin-bottom: 20px;
+}
+
+.success-title {
+  font-size: 2.2rem;
+  color: var(--color-olive-dark);
+  margin-bottom: 12px;
+}
+
+.success-message {
+  font-size: 1.15rem;
+  color: var(--color-text-primary);
+  max-width: 520px;
+  margin: 0 auto 28px;
+  line-height: 1.6;
+}
+
+.success-details-box {
+  background-color: var(--color-bg-main);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  max-width: 480px;
+  margin: 0 auto 32px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.success-detail-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 0.92rem;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed var(--color-border-light);
+}
+
+.success-detail-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.success-detail-row span {
+  color: var(--color-text-muted);
+}
+
+.success-detail-row strong {
+  color: var(--color-olive-dark);
+  text-align: right;
+}
+
+.success-actions {
+  display: flex;
+  justify-content: center;
+}

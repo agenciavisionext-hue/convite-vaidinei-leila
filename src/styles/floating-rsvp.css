@@ -1,0 +1,28 @@
+/* Floating RSVP Mobile Button */
+.floating-rsvp-wrapper {
+  position: fixed;
+  bottom: 24px;
+  right: 20px;
+  z-index: 999;
+  display: block;
+}
+
+@media (min-width: 840px) {
+  .floating-rsvp-wrapper {
+    display: none;
+  }
+}
+
+.floating-rsvp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 8px 24px rgba(197, 168, 128, 0.45);
+  padding: 12px 22px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.floating-heart-icon {
+  animation: pulseSubtle 1.8s infinite ease-in-out;
+}
