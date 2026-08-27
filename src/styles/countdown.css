@@ -1,16 +1,29 @@
 /* Countdown Styles */
 .countdown-section {
   background-color: var(--color-bg-secondary);
-  padding: 60px 20px;
+  padding: 48px 12px;
+}
+
+@media (min-width: 480px) {
+  .countdown-section {
+    padding: 60px 20px;
+  }
 }
 
 .countdown-card {
-  padding: 40px 24px;
+  padding: 32px 12px;
   text-align: center;
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-md);
   border: 1px solid var(--color-border);
   background: linear-gradient(180deg, #FFFFFF 0%, #FAF8F5 100%);
+  width: 100%;
+}
+
+@media (min-width: 480px) {
+  .countdown-card {
+    padding: 40px 24px;
+  }
 }
 
 @media (min-width: 768px) {
@@ -20,13 +33,26 @@
 }
 
 .countdown-header {
-  margin-bottom: 32px;
+  margin-bottom: 28px;
+}
+
+@media (min-width: 600px) {
+  .countdown-header {
+    margin-bottom: 32px;
+  }
 }
 
 .countdown-title {
-  font-size: 2rem;
+  font-size: 1.75rem;
   color: var(--color-olive-dark);
   margin-bottom: 12px;
+  line-height: 1.25;
+}
+
+@media (min-width: 480px) {
+  .countdown-title {
+    font-size: 2rem;
+  }
 }
 
 @media (min-width: 768px) {
@@ -38,18 +64,29 @@
 .countdown-date-badge {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
   background-color: var(--color-olive-tint);
   color: var(--color-olive-dark);
-  padding: 8px 18px;
+  padding: 8px 16px;
   border-radius: var(--radius-full);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   font-weight: 500;
   border: 1px solid var(--color-border-light);
+  max-width: 100%;
+  text-align: center;
+}
+
+@media (min-width: 480px) {
+  .countdown-date-badge {
+    padding: 8px 18px;
+    font-size: 0.95rem;
+  }
 }
 
 .badge-icon {
   color: var(--color-olive);
+  flex-shrink: 0;
 }
 
 /* Grid de Contagem */
@@ -57,13 +94,30 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  margin-bottom: 36px;
+  gap: 4px;
+  margin-bottom: 32px;
+  width: 100%;
+  max-width: 540px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 380px) {
+  .countdown-grid {
+    gap: 6px;
+  }
+}
+
+@media (min-width: 480px) {
+  .countdown-grid {
+    gap: 10px;
+  }
 }
 
 @media (min-width: 600px) {
   .countdown-grid {
     gap: 16px;
+    margin-bottom: 36px;
   }
 }
 
@@ -71,19 +125,34 @@
   background-color: #FFFFFF;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
-  padding: 16px 12px;
-  min-width: 68px;
+  padding: 10px 4px;
+  flex: 1 1 0;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   box-shadow: var(--shadow-sm);
   transition: var(--transition);
+}
+
+@media (min-width: 380px) {
+  .countdown-box {
+    padding: 14px 8px;
+  }
+}
+
+@media (min-width: 480px) {
+  .countdown-box {
+    padding: 16px 14px;
+  }
 }
 
 @media (min-width: 600px) {
   .countdown-box {
     padding: 20px 24px;
-    min-width: 100px;
+    min-width: 96px;
+    flex: initial;
   }
 }
 
@@ -95,11 +164,25 @@
 
 .countdown-number {
   font-family: var(--font-serif);
-  font-size: 2rem;
+  font-size: 1.55rem;
   font-weight: 600;
   color: var(--color-olive-dark);
   line-height: 1;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (min-width: 380px) {
+  .countdown-number {
+    font-size: 1.75rem;
+  }
+}
+
+@media (min-width: 480px) {
+  .countdown-number {
+    font-size: 2.1rem;
+    margin-bottom: 6px;
+  }
 }
 
 @media (min-width: 600px) {
@@ -109,25 +192,51 @@
 }
 
 .countdown-label {
-  font-size: 0.72rem;
+  font-size: 0.62rem;
   text-transform: uppercase;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.05em;
   color: var(--color-text-muted);
-  font-weight: 500;
+  font-weight: 600;
+  white-space: nowrap;
+  line-height: 1.2;
+}
+
+@media (min-width: 380px) {
+  .countdown-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+  }
 }
 
 @media (min-width: 600px) {
   .countdown-label {
     font-size: 0.8rem;
+    letter-spacing: 0.12em;
   }
 }
 
 .countdown-separator {
   font-family: var(--font-serif);
-  font-size: 1.8rem;
+  font-size: 1.2rem;
   font-weight: 400;
   color: var(--color-gold);
-  margin-top: -16px;
+  margin-top: -10px;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+@media (min-width: 480px) {
+  .countdown-separator {
+    font-size: 1.5rem;
+    margin-top: -14px;
+  }
+}
+
+@media (min-width: 600px) {
+  .countdown-separator {
+    font-size: 1.8rem;
+    margin-top: -16px;
+  }
 }
 
 /* Mensagem de Passado */
